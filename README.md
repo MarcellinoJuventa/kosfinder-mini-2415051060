@@ -1,17 +1,18 @@
-# kosfinder_mini
+# KosFinder Mini
 
-A new Flutter project.
+**Mahasiswa:** Marcellino Juventa Kurniantara (`2415051060`)  
+**Program Studi:** Pendidikan Teknik Informatika
 
-## Getting Started
+Project Flutter pertama (*vibe coding* bertahap dengan Antigravity IDE) yang menampilkan 6 data kos dummy lokal, pencarian nama kos *case-insensitive*, *empty state*, dan tombol favorit interaktif menggunakan `setState()`.
 
-This project is a starting point for a Flutter application.
+## Cara Menjalankan
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Pengujian
+```bash
+flutter analyze
+flutter test
+```
